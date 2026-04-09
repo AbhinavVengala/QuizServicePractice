@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: quiz-service
+  datasource:
+    url: jdbc:h2:mem:quizDb
+    username: sa
+    password: ""
+    driver-class-name: org.h2.Driver
+  h2:
+    console:
+      enabled: true
+server:
+  port: 8090
